@@ -17,7 +17,7 @@ export default defineConfig({
     // in Solsona, Ilocos Norte, so those lines are excluded below.
     places: [
       { label: 'Talugtug', region: 'III' },
-      { label: 'Talugtug (spelled "Talugtog")', q: 'Talugtog', region: 'III' },
+      { label: 'Talugtog', region: 'III' },
     ],
     districts: ['leg:nueva-ecija:2nd'],
     exclude: [
